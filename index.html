@@ -1,791 +1,676 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Abhay Yadav — Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="style.css"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhay Yadav — B.Tech IT &amp; Web Developer</title>
+  <meta name="description" content="Portfolio of Abhay Yadav — B.Tech IT student, web developer, and MERN stack learner building projects in public." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- Custom cursor -->
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-dot" id="cursorDot"></div>
+  <!-- NAVBAR -->
+  <header class="site-header" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="nav-brand">abhay<span class="brand-dot">.</span></a>
 
-  <!-- NAV -->
-  <nav id="navbar">
-    <div class="nav-logo">AY</div>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#certifications">Certs</a></li>
-      <li><a href="#profiles">Profiles</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <div class="nav-status">
-      <span class="status-dot"></span> Open to Work
-    </div>
-  </nav>
+      <nav class="nav-menu" id="navMenu" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#profiles">Profiles</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="hero-bg-text">DEVELOPER</div>
-
-    <div class="hero-content">
-      <div class="hero-left">
-        <p class="hero-eyebrow">Hello, I'm</p>
-        <h1 class="hero-name">
-          <span class="line-reveal">Abhay</span>
-          <span class="line-reveal delay-1">Yadav</span>
-        </h1>
-        <p class="hero-role">B.Tech IT &nbsp;·&nbsp; Full Stack Developer &nbsp;·&nbsp; Builder</p>
-        <p class="hero-desc">
-          Crafting digital experiences from Chandpur, UP. Currently mastering the MERN stack and documenting every step of the journey.
-        </p>
-        <div class="hero-ctas">
-          <a href="#projects" class="cta-primary">View My Work</a>
-          <a href="#contact" class="cta-secondary">Get In Touch</a>
-          <a href="#profiles" class="cta-secondary">View Profiles</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat">
-            <span class="stat-num">9+</span>
-            <span class="stat-label">Projects</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat">
-            <span class="stat-num">13+</span>
-            <span class="stat-label">Certifications</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat">
-            <span class="stat-num">7.68, 8.18</span>
-            <span class="stat-label">SGPA (sem1, sem2)</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-right">
-        <div class="profile-frame">
-          <div class="profile-ring"></div>
-          <div class="profile-ring ring-2"></div>
-          <img src="PNGs/profile.jpg" alt="Abhay Yadav" class="profile-img"/>
-          <div class="profile-badge">
-            <span>💻</span> MERN Stack
-          </div>
-        </div>
+      <div class="nav-actions">
+        <span class="status-pill" title="Open to internships and entry-level roles">
+          <span class="status-dot"></span>
+          Open to work
+        </span>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
       </div>
     </div>
+  </header>
 
-    <div class="scroll-hint">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <p class="hero-kicker">B.Tech IT (2025–2029) · Rajkiya Engineering College, Bijnor</p>
+          <h1 class="hero-title">Abhay Yadav</h1>
+          <p class="hero-subtitle">
+            Full-stack web developer building with the MERN stack, practicing DSA in C++, and shipping real-world projects.
+          </p>
 
-  <!-- ABOUT -->
-  <section id="about" class="section">
-    <div class="section-header">
-      <span class="section-num">01</span>
-      <h2 class="section-title">About Me</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-text">
-        <p class="about-lead">I'm a passionate developer who turns ideas into interactive web experiences.</p>
-        <p>Pursuing B.Tech in Information Technology after completing my 12th, I bring a fresh perspective to coding and problem-solving, driven by curiosity and a strong foundation in learning.</p>
-        <p>I believe in building in public. Every project, certificate, and milestone gets shared on LinkedIn with #CoderArmy — because learning out loud is the best way to grow.</p>
-        <div class="about-tags">
-          <span class="atag">🌱 Lifelong Learner</span>
-          <span class="atag">🏗️ Builder</span>
-          <span class="atag">📢 Building in Public</span>
-          <span class="atag">☁️ Cloud Curious</span>
-          <span class="atag">💹 Finance + Tech</span>
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a href="https://github.com/abhayyadav0090" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+          </div>
+
+          <dl class="hero-meta">
+            <div class="meta-item">
+              <dt>Projects</dt>
+              <dd>10 Shipped</dd>
+            </div>
+            <div class="meta-item">
+              <dt>Certifications</dt>
+              <dd>15 Completed</dd>
+            </div>
+            <div class="meta-item">
+              <dt>SGPA</dt>
+              <dd>7.68 (S1) · 8.18 (S2)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <img src="PNGs/profile.jpg" alt="Abhay Yadav" class="hero-photo" />
         </div>
       </div>
-      <div class="about-card">
-        <div class="info-row">
-          <span class="info-label">📍 Location</span>
-          <span class="info-value">Mainpuri, UP, India</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">🎓 Degree</span>
-          <span class="info-value">B.Tech IT (2025-29)</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">📊 SGPA</span>
-          <span class="info-value">7.68 / 10</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">📧 Email</span>
-          <span class="info-value">abhayyadav19955@gmail.com</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">🔭 Currently</span>
-          <span class="info-value">Learning MERN Stack</span>
-        </div>
-        <a href="mailto:abhayyadav19955@gmail.com" class="cta-primary" style="margin-top:20px;display:inline-block;">Hire Me</a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SKILLS -->
-  <section id="skills" class="section section-alt">
-    <div class="section-header">
-      <span class="section-num">02</span>
-      <h2 class="section-title">Skills</h2>
-    </div>
-    <div class="skills-grid">
-
-      <div class="skill-category">
-        <div class="skill-cat-icon">🖥️</div>
-        <h3>Frontend</h3>
-        <div class="skill-bars">
-          <div class="skill-bar-row">
-            <span>HTML & CSS</span>
-            <div class="bar"><div class="bar-fill" style="--w:92%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span>JavaScript</span>
-            <div class="bar"><div class="bar-fill" style="--w:15%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span>React</span>
-            <div class="bar"><div class="bar-fill" style="--w:0%"></div></div>
-          </div>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">About</h2>
+          <p class="section-desc">Background, academics, and what I am focused on right now.</p>
         </div>
-      </div>
 
-      <div class="skill-category">
-        <div class="skill-cat-icon">⚙️</div>
-        <h3>Backend</h3>
-        <div class="skill-bars">
-          <div class="skill-bar-row">
-            <span>Node.js</span>
-            <div class="bar"><div class="bar-fill" style="--w:0%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span>Express.js</span>
-            <div class="bar"><div class="bar-fill" style="--w:0%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span>MongoDB</span>
-            <div class="bar"><div class="bar-fill" style="--w:1%"></div></div>
-          </div>
-        </div>
-      </div>
+        <div class="about-grid">
+          <div class="about-prose">
+            <p>
+              I'm an Information Technology undergraduate at <strong>Rajkiya Engineering College, Bijnor</strong> (2025–2029 batch), originally from <strong>Mainpuri, Uttar Pradesh</strong>.
+            </p>
+            <p>
+              I build full-stack web applications with the MERN stack and Gemini API, while strengthening my fundamentals in JavaScript and Data Structures &amp; Algorithms in C++ (learning through Rohit Negi's courses and practicing on LeetCode and Code360).
+            </p>
+            <p>
+              I also document my daily progress, projects, and learnings publicly on LinkedIn under <strong>#CoderArmy</strong>.
+            </p>
 
-      <div class="skill-category">
-        <div class="skill-cat-icon">☁️</div>
-        <h3>Cloud & Tools</h3>
-        <div class="skill-bars">
-          <div class="skill-bar-row">
-            <span>AWS Basics</span>
-            <div class="bar"><div class="bar-fill" style="--w:5%"></div></div>
+            <div class="experience-block">
+              <h3 class="exp-heading">Experience</h3>
+              <div class="exp-list">
+                <div class="exp-item">
+                  <div class="exp-title">National Summer Internship (NSI) — DSA in C++</div>
+                  <div class="exp-org">IIT Kanpur</div>
+                </div>
+                <div class="exp-item">
+                  <div class="exp-title">Kartik Maas — Damodar Maas Tracker</div>
+                  <div class="exp-org">Developed for ISKCON</div>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="skill-bar-row">
-            <span>Git & GitHub</span>
-            <div class="bar"><div class="bar-fill" style="--w:80%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span>AI Tools</span>
-            <div class="bar"><div class="bar-fill" style="--w:78%"></div></div>
+
+          <div class="about-details card">
+            <div class="detail-row">
+              <span class="detail-label">College</span>
+              <span class="detail-value">REC Bijnor (B.Tech IT, 2025–29)</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">SGPA</span>
+              <span class="detail-value">7.68 (Sem 1) · 8.18 (Sem 2)</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Hometown</span>
+              <span class="detail-value">Mainpuri, Uttar Pradesh</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Current Focus</span>
+              <span class="detail-value">MERN Stack &amp; C++ DSA</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Email</span>
+              <span class="detail-value">
+                <a href="mailto:abhayyadav19955@gmail.com">abhayyadav19955@gmail.com</a>
+                <button type="button" class="copy-btn" data-copy="abhayyadav19955@gmail.com" aria-label="Copy email address">Copy</button>
+              </span>
+            </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <div class="skill-category">
-        <div class="skill-cat-icon">🧠</div>
-        <h3>Other</h3>
-        <div class="skill-bars">
-          <div class="skill-bar-row">
-            <span>Python</span>
-            <div class="bar"><div class="bar-fill" style="--w:8%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span>C</span>
-            <div class="bar"><div class="bar-fill" style="--w:78%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span>C++</span>
-            <div class="bar"><div class="bar-fill" style="--w:60%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span>Content Writing</span>
-            <div class="bar"><div class="bar-fill" style="--w:85%"></div></div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="section">
-    <div class="section-header">
-      <span class="section-num">03</span>
-      <h2 class="section-title">Projects</h2>
-    </div>
-    <div class="projects-grid">
-
-      <div class="project-card featured">
-        <div class="project-num">01</div>
-        <div class="project-tag-top">⭐ Featured</div>
-        <div class="project-emoji">🗃️</div>
-        <h3>Productivity Website</h3>
-        <p>
-          A sleek, responsive productivity website built with HTML, CSS, and JavaScript.</li>
-          Features: Task management, calendar integration, and focus timer, habit tracker, Notes.</li>
-          Designed with a clean UI and smooth animations for an engaging user experience.</li>
-        </p>
-        <div class="project-tech">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span>
-        </div>
-        <a href="https://ai-aqit.onrender.com" target="_blank" class="project-link">View Live <span>→</span>
-        <a href="https://github.com/abhayyadav0090/AI" target="_blank" class="project-link">View Code <span>→</span>
-        </a>
-      </div>
-      
-      <div class="project-card">
-        <div class="project-num">02</div>
-        <div class="project-emoji">🛠️</div>
-        <h3>MERN Practice</h3>
-        <p>A hands-on collection of MERN stack exercises, daily class learnings and deployments.</p>
-        <div class="project-tech">
-          <span>HTML</span><span>CSS</span><span>Responsive</span>
-        </div>
-        <a href="https://abhayyadav0090.github.io/MERN-Practice/" target="_blank" class="project-link">View Live <span>→</span>
-        <a href="https://github.com/abhayyadav0090/MERN-Practice" target="_blank" class="project-link">View Code <span>→</span>
-        </a>
-      </div>
-
-      <div class="project-card">
-        <div class="project-num">03</div>
-        <div class="project-emoji">📚</div>
-        <h3>Codes Collection</h3>
-        <p>A diverse set of practice programs and exercises — covering C, C++, JavaScript, and more. Built to strengthen fundamentals, logic, and problem-solving skills.</p>
-        <div class="project-tech">
-          <span>C</span><span>C++</span><span>JavaScript</span><span>Practice</span>
-        </div>
-        <!-- Live demo link -->
-        <a href="https://abhayyadav0090.github.io/Codes/" target="_blank" class="project-link">
-          View Live <span>→</span>
-        </a>
-        <!-- GitHub repo link -->
-        <a href="https://github.com/abhayyadav0090/Codes" target="_blank" class="project-link">
-          View Code <span>→</span>
-        </a>
-      </div>
-
-      
-      <div class="project-card">
-        <div class="project-num">04</div>
-        <div class="project-emoji">📅</div>
-        <h3>Daily Routine Webpage</h3>
-        <p>A beautiful timeline-style daily schedule page built during LetsUpgrade Bootcamp. Features color-coded time blocks and smooth CSS animations.</p>
-        <div class="project-tech">
-          <span>HTML</span><span>CSS</span>
-        </div>
-        <a href="https://abhayyadav0090.github.io/daily-routine-webpage/" target="_blank" class="project-link">View Live <span>→</span>
-        <a href="https://github.com/abhayyadav0090/daily-routine-webpage" target="_blank" class="project-link">View Code <span>→</span>
-        </a>
-      </div>
-
-      <div class="project-card">
-        <div class="project-num">05</div>
-        <div class="project-emoji">🥗</div>
-        <h3>Nutri-Flex</h3>
-        <p>A nutrition-themed responsive web app with a modern, mobile-friendly design. Blends creativity with practical health information presentation.</p>
-        <div class="project-tech">
-          <span>HTML</span><span>CSS</span><span>Responsive</span>
-        </div>
-        <a href="https://abhayyadav0090.github.io/Nutri-Flex/" target="_blank" class="project-link">View Live <span>→</span>
-        <a href="https://github.com/abhayyadav0090/Nutri-Flex" target="_blank" class="project-link">View Code <span>→</span>
-        </a>
-      </div>
-
-      <div class="project-card">
-        <div class="project-num">06</div>
-        <div class="project-emoji">🧑‍💻</div>
-        <h3>Portfolio Website</h3>
-        <p>A responsive personal portfolio showcasing projects, skills, and contact info. Built with clean card layouts and hover effects — the very site you're looking at!</p>
-        <div class="project-tech">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span>
-        </div>
-        <a href="https://abhayyadav0090.github.io/portfolio/" target="_blank" class="project-link">View Live <span>→</span>
-        <a href="https://github.com/abhayyadav0090/portfolio" target="_blank" class="project-link">View Code <span>→</span>
-        </a>
-      </div>
-
-      <div class="project-card">
-        <div class="project-num">07</div>
-        <div class="project-emoji">📄</div>
-        <h3>Simple Portfolio Website</h3>
-        <p>A clean and responsive portfolio website template built with HTML and CSS, designed to showcase projects and skills in an organized manner.</p>
-        <div class="project-tech">
-          <span>HTML</span><span>CSS</span>
-        </div>
-        <a href="https://abhayyadav0090.github.io/portfolio2/" target="_blank" class="project-link">View Live <span>→</span>
-        <a href="https://github.com/abhayyadav0090/portfolio2" target="_blank" class="project-link">View Code <span>→</span>
-        </a>
-      </div>
-
-      <div class="project-card">
-        <div class="project-num">08</div>
-        <div class="project-emoji">🗂️</div>
-        <h3>All Projects</h3>
-        <p>A centralized hub for all my development projects, featuring a clean layout and easy navigation to showcase my work.</p>
-        <div class="project-tech">
-          <span>HTML</span><span>CSS</span>
-        </div>
-        <a href="https://abhayyadav0090.github.io/All-Projects/" target="_blank" class="project-link">View Live <span>→</span>
-        <a href="https://github.com/abhayyadav0090/All-Projects" target="_blank" class="project-link">View Code <span>→</span>
-        </a>
-      </div>
-
-      <div class="project-card">
-        <div class="project-num">09</div>
-        <div class="project-emoji">🥛</div>
-        <h3>AmulSpray</h3>
-        <p>A self-initiated project built using HTML & CSS to design a product-focused webpage with a clean layout and structured content.</p>
-        <div class="project-tech">
-          <span>HTML</span><span>CSS</span>
-        </div>
-        <a href="https://abhayyadav0090.github.io/AmulSpray/" target="_blank" class="project-link">View Live <span>→</span>
-        <a href="https://github.com/abhayyadav0090/AmulSpray" target="_blank" class="project-link">View Code <span>→</span>
-        </a>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- CERTIFICATIONS -->
-  <section id="certifications" class="section section-alt">
-    <div class="section-header">
-      <span class="section-num">04</span>
-      <h2 class="section-title">Certifications</h2>
-    </div>
-    <div class="certs-list">
-
-      <div class="cert-item">
-        <div class="cert-icon">🏅</div>
-        <div class="cert-info">
-          <h4>MERN Stack Development</h4>
-          <span class="cert-issuer">Great Learning &amp; Coder Army</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">📜</div>
-        <div class="cert-info">
-          <h4>National Summer Internship – DSA (C++)</h4>
-          <span class="cert-issuer">IIT Kanpur</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">🎨</div>
-        <div class="cert-info">
-          <h4>CSS (Basic)</h4>
-          <span class="cert-issuer">HackerRank</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">⚛️</div>
-        <div class="cert-info">
-          <h4>Frontend Developer (React) Role Certification</h4>
-          <span class="cert-issuer">HackerRank</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">🤖</div>
-        <div class="cert-info">
-          <h4>AI and Cybersecurity Awareness-AI for All</h4>
-          <span class="cert-issuer">TCS iON</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">🤖</div>
-        <div class="cert-info">
-          <h4>YUVA AI for All</h4>
-          <span class="cert-issuer">TCS iON</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">🔒</div>
-        <div class="cert-info">
-          <h4>Deloitte Cyber Job Simulation</h4>
-          <span class="cert-issuer">Deloitte</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">☁️</div>
-        <div class="cert-info">
-          <h4>AWS Cloud Foundations</h4>
-          <span class="cert-issuer">Amazon Web Services</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">🌐</div>
-        <div class="cert-info">
-          <h4>HTML &amp; CSS Bootcamp</h4>
-          <span class="cert-issuer">LetsUpgrade</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">⚙️</div>
-        <div class="cert-info">
-          <h4>Node.js Bootcamp</h4>
-          <span class="cert-issuer">LetsUpgrade</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">📊</div>
-        <div class="cert-info">
-          <h4>Excel Bootcamp</h4>
-          <span class="cert-issuer">LetsUpgrade</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">🤖</div>
-        <div class="cert-info">
-          <h4>AI Tools Workshop</h4>
-          <span class="cert-issuer">Workshop Certification</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">📊</div>
-        <div class="cert-info">
-          <h4>Financial Literacy Quiz</h4>
-          <span class="cert-issuer">NISM / SEBI</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">📚</div>
-        <div class="cert-info">
-          <h4>First Look: Claude Cowork</h4>
-          <span class="cert-issuer">Skillsoft</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-icon">🏅</div>
-        <div class="cert-info">
-          <h4>ELEVATE 2026 - Certificate of Appreciation</h4>
-          <span class="cert-issuer">Unstop</span>
-        </div>
-        <div class="cert-badge">Verified</div>
-      </div>
-
-
-    </div>
-  </section>
-    
-  <section id="profiles" class="section">
-    <div class="section-header">
-      <span class="section-num">05</span>
-      <h2 class="section-title">Profiles</h2>
-    </div>
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-
-      <!-- CODOLIO — iframe works -->
-      <div class="profile-card" style="overflow: hidden; padding: 0; display: flex; flex-direction: column;">
-        <div style="padding: 12px 16px; border-bottom: 1px solid rgba(255,255,255,0.07); display: flex; align-items: center; gap: 10px;">
-          <span>🏆 Codolio Dashboard</span>
-          <a href="https://codolio.com/profile/Abhayyadav0090" target="_blank" style="margin-left: auto; font-size: 12px; opacity: 0.6;">open ↗</a>
-        </div>
-        <iframe
-          src="https://codolio.com/profile/Abhayyadav0090"
-          style="width: 100%; height: 340px; border: none;"
-          loading="lazy"
-          title="Codolio Dashboard">
-        </iframe>
-      </div>
-
-      <!-- LINKEDIN — styled card (iframe blocked by LinkedIn) -->
-      <div class="profile-card" style="display: flex; flex-direction: column; gap: 20px;">
-        <div style="display: flex; align-items: center; gap: 12px;">
-          <div style="width: 52px; height: 52px; border-radius: 50%; background: #0a66c2; display: flex; align-items: center; justify-content: center; font-weight: 700; color: white; font-size: 18px;">AY</div>
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-muted">
+      <div class="container">
+        <div class="section-head section-head-row">
           <div>
-            <p style="font-weight: 700; margin: 0;">Abhay Yadav</p>
-            <p style="font-size: 13px; opacity: 0.6; margin: 0;">B.Tech IT · Full Stack Developer</p>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-desc">Selected web apps and practice repositories I have built and deployed.</p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-tab active" data-filter="all">All (10)</button>
+            <button type="button" class="filter-tab" data-filter="app">Full Stack &amp; Apps</button>
+            <button type="button" class="filter-tab" data-filter="practice">Practice &amp; UI</button>
           </div>
         </div>
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
-          <div style="background: rgba(255,255,255,0.04); border-radius: 8px; padding: 10px 12px;">
-            <p style="font-size: 11px; opacity: 0.5; margin: 0 0 4px;">#CoderArmy</p>
-            <p style="font-size: 13px; font-weight: 600; margin: 0;">Building in Public</p>
+
+        <div class="projects-grid">
+
+          <article class="project-card project-featured" data-category="app">
+            <div class="project-top">
+              <span class="project-badge">Featured Project</span>
+              <div class="project-links">
+                <a href="https://ai-aqit.onrender.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                <a href="https://github.com/abhayyadav0090/AI" target="_blank" rel="noopener noreferrer">Code ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">NexOS</h3>
+            <p class="project-desc">
+              My flagship productivity web app combining task management, calendar, focus timer, habit tracker, and notes with a Gemini-powered AI assistant.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Gemini API</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="app">
+            <div class="project-top">
+              <span class="project-type">Built for ISKCON</span>
+              <div class="project-links">
+                <a href="https://kartik-maas.onrender.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                <a href="https://github.com/abhayyadav0090/kartik-maas" target="_blank" rel="noopener noreferrer">Code ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Kartik Maas</h3>
+            <p class="project-desc">
+              A 30-day Damodar Maas daily-practice tracker built for ISKCON. Supports 12 default vows, custom practices, reminders, progress analytics, and user login.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">MongoDB</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="app">
+            <div class="project-top">
+              <span class="project-type">SIH 2026</span>
+              <div class="project-links">
+                <a href="https://jana-samadhan.vercel.app/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Jan Samadhan</h3>
+            <p class="project-desc">
+              A community platform built for Smart India Hackathon 2026 where citizens report local issues and get AI-powered assistance via the Gemini API.
+            </p>
+            <div class="tag-list">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Tailwind CSS</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="app">
+            <div class="project-top">
+              <span class="project-type">Web App</span>
+              <div class="project-links">
+                <a href="https://abhayyadav0090.github.io/Nutri-Flex/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                <a href="https://github.com/abhayyadav0090/Nutri-Flex" target="_blank" rel="noopener noreferrer">Code ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Nutri-Flex</h3>
+            <p class="project-desc">
+              A nutrition-themed responsive web app designed to present practical health and diet information in a clean, mobile-friendly layout.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Responsive</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="practice">
+            <div class="project-top">
+              <span class="project-type">Coursework</span>
+              <div class="project-links">
+                <a href="https://abhayyadav0090.github.io/MERN-Practice/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                <a href="https://github.com/abhayyadav0090/MERN-Practice" target="_blank" rel="noopener noreferrer">Code ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">MERN Practice</h3>
+            <p class="project-desc">
+              Exercises, daily learnings, and frontend deployments from my full-stack development course.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="practice">
+            <div class="project-top">
+              <span class="project-type">DSA &amp; Logic</span>
+              <div class="project-links">
+                <a href="https://abhayyadav0090.github.io/Codes/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                <a href="https://github.com/abhayyadav0090/Codes" target="_blank" rel="noopener noreferrer">Code ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Codes Collection</h3>
+            <p class="project-desc">
+              Solutions and practice programs covering C, C++, DSA, and JavaScript from LeetCode and Code360.
+            </p>
+            <div class="tag-list">
+              <span class="tag">C</span>
+              <span class="tag">C++</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="practice">
+            <div class="project-top">
+              <span class="project-type">UI Project</span>
+              <div class="project-links">
+                <a href="https://abhayyadav0090.github.io/daily-routine-webpage/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                <a href="https://github.com/abhayyadav0090/daily-routine-webpage" target="_blank" rel="noopener noreferrer">Code ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Daily Routine Webpage</h3>
+            <p class="project-desc">
+              A timeline-style daily schedule page built during the LetsUpgrade Bootcamp with color-coded time blocks.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="practice">
+            <div class="project-top">
+              <span class="project-type">Portfolio</span>
+              <div class="project-links">
+                <a href="https://abhayyadav0090.github.io/portfolio2/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                <a href="https://github.com/abhayyadav0090/portfolio2" target="_blank" rel="noopener noreferrer">Code ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">Simple Portfolio</h3>
+            <p class="project-desc">
+              A clean, minimal HTML &amp; CSS portfolio website built while following Rohit Negi's class.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="practice">
+            <div class="project-top">
+              <span class="project-type">UI Project</span>
+              <div class="project-links">
+                <a href="https://abhayyadav0090.github.io/AmulSpray/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                <a href="https://github.com/abhayyadav0090/AmulSpray" target="_blank" rel="noopener noreferrer">Code ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">AmulSpray Landing Page</h3>
+            <p class="project-desc">
+              A self-initiated product showcase webpage built with structured HTML and custom CSS layout.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="practice">
+            <div class="project-top">
+              <span class="project-type">Directory</span>
+              <div class="project-links">
+                <a href="https://abhayyadav0090.github.io/All-Projects/" target="_blank" rel="noopener noreferrer">Live ↗</a>
+                <a href="https://github.com/abhayyadav0090/All-Projects" target="_blank" rel="noopener noreferrer">Code ↗</a>
+              </div>
+            </div>
+            <h3 class="project-title">All Projects Hub</h3>
+            <p class="project-desc">
+              A centralized index page with live previews for all my web projects and experiments.
+            </p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Skills &amp; Stack</h2>
+          <p class="section-desc">Tools and languages I work with today, alongside what I am actively learning.</p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="card skill-group">
+            <h3 class="skill-group-title">Frontend</h3>
+            <div class="tag-list tag-list-lg">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">React</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Responsive Design</span>
+            </div>
           </div>
-          <div style="background: rgba(255,255,255,0.04); border-radius: 8px; padding: 10px 12px;">
-            <p style="font-size: 11px; opacity: 0.5; margin: 0 0 4px;">Goal</p>
-            <p style="font-size: 13px; font-weight: 600; margin: 0;">Full Stack Developer by 2029</p>
+
+          <div class="card skill-group">
+            <h3 class="skill-group-title">Backend, Languages &amp; Tools</h3>
+            <div class="tag-list tag-list-lg">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Gemini API</span>
+              <span class="tag">C</span>
+              <span class="tag">C++ (DSA)</span>
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">AWS Cloud Basics</span>
+            </div>
           </div>
         </div>
-        <div style="display: flex; flex-wrap: wrap; gap: 6px;">
-          <span style="font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.15); opacity: 0.8;">MERN Stack</span>
-          <span style="font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.15); opacity: 0.8;">HTML & CSS</span>
-          <span style="font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.15); opacity: 0.8;">JavaScript</span>
-          <span style="font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.15); opacity: 0.8;">React</span>
-          <span style="font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.15); opacity: 0.8;">C & C++</span>
-          <span style="font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.15); opacity: 0.8;">Learning DSA</span>
-        </div>
-        <a href="https://www.linkedin.com/in/abhay-yadav-6923742b5/" target="_blank" style="display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px; background: #0a66c2; color: white; border-radius: 8px; font-weight: 600; text-decoration: none;">
-          View LinkedIn Profile ↗
-        </a>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <!-- CONTACT -->
-  <section id="contact" class="section">
-    <div class="section-header">
-      <span class="section-num">06</span>
-      <h2 class="section-title">Get In Touch</h2>
-    </div>
-
-    <p class="contact-lead">Have a project in mind? Let's build something great together.</p>
-    <p class="contact-sub">I'm always open to collaborations, internships, freelance work, or just a good conversation about tech and learning.</p>
-
-    <!-- Contact methods grid — same style as certs -->
-    <div class="contact-grid">
-
-      <a href="mailto:abhayyadav19955@gmail.com" class="contact-item">
-        <div class="contact-icon"><img src="PNGs/email.png" height="24px" style="filter:invert(1)"></div>
-        <div class="contact-info">
-          <h4>Email</h4>
-          <span class="contact-val">abhayyadav19955@gmail.com</span>
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section section-muted">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <h2 class="section-title">Certifications</h2>
+            <p class="section-desc">Courses, bootcamps, and assessments completed.</p>
+          </div>
+          <button type="button" class="btn btn-ghost btn-sm" id="toggleCertsBtn">Show all 15</button>
         </div>
-        <div class="cert-badge">Reach Out</div>
-      </a>
 
-      <a href="https://github.com/abhayyadav0090" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="PNGs/git.png" height="24px" style="filter:invert(1)"></div>
-        <div class="contact-info">
-          <h4>GitHub</h4>
-          <span class="contact-val">Abhay Yadav</span>
+        <div class="certs-grid" id="certsGrid">
+          <div class="cert-card">
+            <h4>MERN Stack Development</h4>
+            <span>Great Learning &amp; Coder Army</span>
+          </div>
+          <div class="cert-card">
+            <h4>National Summer Internship – DSA (C++)</h4>
+            <span>IIT Kanpur</span>
+          </div>
+          <div class="cert-card">
+            <h4>Frontend Developer (React) Role</h4>
+            <span>HackerRank</span>
+          </div>
+          <div class="cert-card">
+            <h4>AWS Cloud Foundations</h4>
+            <span>Amazon Web Services</span>
+          </div>
+          <div class="cert-card">
+            <h4>Deloitte Cyber Job Simulation</h4>
+            <span>Deloitte</span>
+          </div>
+          <div class="cert-card">
+            <h4>CSS (Basic)</h4>
+            <span>HackerRank</span>
+          </div>
+          <div class="cert-card cert-extra">
+            <h4>AI &amp; Cybersecurity Awareness – AI for All</h4>
+            <span>TCS iON</span>
+          </div>
+          <div class="cert-card cert-extra">
+            <h4>YUVA AI for All</h4>
+            <span>TCS iON</span>
+          </div>
+          <div class="cert-card cert-extra">
+            <h4>HTML &amp; CSS Bootcamp</h4>
+            <span>LetsUpgrade</span>
+          </div>
+          <div class="cert-card cert-extra">
+            <h4>Node.js Bootcamp</h4>
+            <span>LetsUpgrade</span>
+          </div>
+          <div class="cert-card cert-extra">
+            <h4>Excel Bootcamp</h4>
+            <span>LetsUpgrade</span>
+          </div>
+          <div class="cert-card cert-extra">
+            <h4>ELEVATE 2026 – Certificate of Appreciation</h4>
+            <span>Unstop</span>
+          </div>
+          <div class="cert-card cert-extra">
+            <h4>First Look: Claude Cowork</h4>
+            <span>Skillsoft</span>
+          </div>
+          <div class="cert-card cert-extra">
+            <h4>Financial Literacy Quiz</h4>
+            <span>NISM / SEBI</span>
+          </div>
+          <div class="cert-card cert-extra">
+            <h4>AI Tools Workshop</h4>
+            <span>Workshop Certification</span>
+          </div>
         </div>
-        <div class="cert-badge">Follow</div>
-      </a>
-
-      <a href="https://codolio.com/profile/Abhayyadav0090" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="https://codolio.com/codolio_assets/codolio.svg" height="24px"></div>
-        <div class="contact-info">
-          <h4>Codolio</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Profile</div>
-      </a>
-
-      <a href="https://www.linkedin.com/in/abhay-yadav-6923742b5/" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="PNGs/linkedin.png" height="24px"></div>
-        <div class="contact-info">
-          <h4>LinkedIn</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Connect</div>
-      </a>
-
-      <a href="https://www.naukri.com/mnj/fullProfile" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="PNGs/naukri.png" height="24px"></div>
-        <div class="contact-info">
-          <h4>Naukri</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Profile</div>
-      </a>
-
-      <a href="https://unstop.com/u/abhayyad55102" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="https://simpleicons.org/icons/unstop.svg" height="24px" style="filter:invert(1)"></div>
-        <div class="contact-info">
-          <h4>Unstop</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Profile</div>
-      </a>
-
-      <a href="https://leetcode.com/u/abhayyadav19955/" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="PNGs/leetcode.png" height="24px"></div>
-        <div class="contact-info">
-          <h4>LeetCode</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">compete</div>
-      </a>
-
-      <a href="https://www.naukri.com/code360/profile/abhayyadavay?utm=codolio" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="https://simpleicons.org/icons/codingninjas.svg" height="24px" style="filter:invert(1)"></div>
-        <div class="contact-info">
-          <h4>Code Studio</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Compete</div>
-      </a>
-
-      <a href="https://www.codechef.com/users/abhayyadav0090" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="PNGs/codechef.png" height="24px" style="filter:invert(1)"></div>
-        <div class="contact-info">
-          <h4>CodeChef</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Compete</div>
-      </a>
-
-      <a href="https://www.codeforces.com/profile/abhayyadav0090" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="PNGs/codeforces.png" height="24px"></div>
-        <div class="contact-info">
-          <h4>Codeforces</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Compete</div>
-      </a>
-
-      <a href="https://www.hackerrank.com/abhayyadav19955" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="PNGs/hackerrank.png" height="24px" style="filter:invert(1)"></div>
-        <div class="contact-info">
-          <h4>HackerRank</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Compete</div>
-      </a>
-
-      <a href="https://www.geeksforgeeks.org/profile/abhayyadav0090" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="https://simpleicons.org/icons/geeksforgeeks.svg" height="24px" style="filter:invert(1)"></div>
-        <div class="contact-info">
-          <h4>GeeksforGeeks</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Compete</div>
-      </a>
-
-      <a href="https://atcoder.jp/users/abhayyadav0090?utm=codolio" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="PNGs/atcoder.png" height="24px" style="filter:invert(0.1)" ></div>
-        <div class="contact-info">
-          <h4>AtCoder</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Compete</div>
-      </a>
-
-      <a href="https://profiles.topcoder.com/abhayyadav0090" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="https://simpleicons.org/icons/topcoder.svg" height="24px" style="filter:invert(1)"></div>
-        <div class="contact-info">
-          <h4>TopCoder</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Compete</div>
-      </a>
-
-      <a href="https://www.interviewbit.com/profile/abhayyadav0090/" target="_blank" class="contact-item" >
-        <div class="contact-icon"><img src="PNGs/interviewbit.png" height="24px"  ></div>
-        <div class="contact-info">
-          <h4>InterviewBit</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Compete</div>
-      </a>
-
-      <a href="https://www.instagram.com/recb.abhay.yadav/" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="PNGs/instagram.png" height="24px" ></div>
-        <div class="contact-info">
-          <h4>Instagram</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Follow</div>
-      </a>
-
-      <a href="https://www.threads.com/@recb.abhay.yadav" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="https://simpleicons.org/icons/threads.svg" height="24px" style="filter:invert(1)" ></div>
-        <div class="contact-info">
-          <h4>Threads</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Connect</div>
-      </a>
-
-      <a href="https://www.reddit.com/user/Responsible-Eye-7475/" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="https://simpleicons.org/icons/reddit.svg" height="24px" style="filter:invert(1)"></div>
-        <div class="contact-info">
-          <h4>Reddit</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Connect</div>
-      </a>
-
-      <a href="https://x.com/abhayyadav19955" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="https://simpleicons.org/icons/x.svg" height="24px" style="filter:invert(1)"></div>
-        <div class="contact-info">
-          <h4>X / Twitter</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Follow</div>
-      </a>
-
-      <a href="https://discord.gg/P8Qpz96T" target="_blank" class="contact-item">
-        <div class="contact-icon"><img src="https://simpleicons.org/icons/discord.svg" height="24px" style="filter:invert(1)"></div>
-        <div class="contact-info">
-          <h4>Discord</h4>
-          <span class="contact-val">Abhay Yadav</span>
-        </div>
-        <div class="cert-badge">Join</div>
-      </a>
-
-    </div>
-
-    <!-- Contact form below grid -->
-    <div class="contact-form-box" style="margin-top: 40px;">
-      <div class="form-row">
-        <input type="text" id="fname" placeholder="Your Name" />
       </div>
-      <div class="form-row">
-        <input type="email" id="femail" placeholder="Your Email" />
+    </section>
+
+    <!-- PROFILES -->
+    <section id="profiles" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Developer Profiles</h2>
+          <p class="section-desc">Track my coding stats on Codolio or connect with me on LinkedIn.</p>
+        </div>
+
+        <div class="profiles-grid">
+          <div class="card profile-embed-card">
+            <div class="profile-card-head">
+              <span class="profile-card-title">Codolio Dashboard</span>
+              <a href="https://codolio.com/profile/Abhayyadav0090" target="_blank" rel="noopener noreferrer" class="profile-ext-link">Open ↗</a>
+            </div>
+            <iframe
+              src="https://codolio.com/profile/Abhayyadav0090"
+              class="codolio-frame"
+              loading="lazy"
+              title="Abhay Yadav Codolio Dashboard">
+            </iframe>
+          </div>
+
+          <div class="card linkedin-card">
+            <div class="linkedin-head">
+              <div class="linkedin-avatar">AY</div>
+              <div>
+                <h3>Abhay Yadav</h3>
+                <p>B.Tech IT · Aspiring Full Stack Developer</p>
+              </div>
+            </div>
+
+            <div class="linkedin-stats">
+              <div class="linkedin-stat-box">
+                <span class="stat-k">#CoderArmy</span>
+                <span class="stat-v">Building in Public</span>
+              </div>
+              <div class="linkedin-stat-box">
+                <span class="stat-k">Goal</span>
+                <span class="stat-v">Full Stack Developer (2029)</span>
+              </div>
+            </div>
+
+            <div class="tag-list">
+              <span class="tag">MERN Stack</span>
+              <span class="tag">HTML &amp; CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">React</span>
+              <span class="tag">C &amp; C++</span>
+              <span class="tag">DSA</span>
+            </div>
+
+            <a href="https://www.linkedin.com/in/abhay-yadav-6923742b5/" target="_blank" rel="noopener noreferrer" class="btn btn-linkedin">
+              View LinkedIn Profile ↗
+            </a>
+          </div>
+        </div>
       </div>
-      <div class="form-row">
-        <textarea id="fmsg" placeholder="Your Message" rows="4"></textarea>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-desc">Open to internships, collaborations, and learning opportunities.</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-links-wrap">
+            <div class="link-group">
+              <h3 class="link-group-title">Direct &amp; Developer</h3>
+              <div class="link-pills">
+                <a href="mailto:abhayyadav19955@gmail.com" class="link-pill">
+                  <img src="PNGs/email.png" alt="" class="mono-icon" />
+                  <span>Email</span>
+                </a>
+                <a href="https://github.com/abhayyadav0090" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="PNGs/git.png" alt="" class="mono-icon" />
+                  <span>GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/abhay-yadav-6923742b5/" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="PNGs/linkedin.png" alt="" />
+                  <span>LinkedIn</span>
+                </a>
+                <a href="https://codolio.com/profile/Abhayyadav0090" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="https://codolio.com/codolio_assets/codolio.svg" alt="" />
+                  <span>Codolio</span>
+                </a>
+                <a href="https://www.naukri.com/mnj/fullProfile" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="PNGs/naukri.png" alt="" />
+                  <span>Naukri</span>
+                </a>
+                <a href="https://unstop.com/u/abhayyad55102" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="https://simpleicons.org/icons/unstop.svg" alt="" class="mono-icon" />
+                  <span>Unstop</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="link-group">
+              <h3 class="link-group-title">Coding &amp; Problem Solving</h3>
+              <div class="link-pills">
+                <a href="https://leetcode.com/u/abhayyadav19955/" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="PNGs/leetcode.png" alt="" class="icon-light-bg" />
+                  <span>LeetCode</span>
+                </a>
+                <a href="https://www.codeforces.com/profile/abhayyadav0090" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="PNGs/codeforces.png" alt="" />
+                  <span>Codeforces</span>
+                </a>
+                <a href="https://www.codechef.com/users/abhayyadav0090" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="PNGs/codechef.png" alt="" class="mono-icon" />
+                  <span>CodeChef</span>
+                </a>
+                <a href="https://www.hackerrank.com/abhayyadav19955" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="PNGs/hackerrank.png" alt="" class="mono-icon" />
+                  <span>HackerRank</span>
+                </a>
+                <a href="https://www.geeksforgeeks.org/profile/abhayyadav0090" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="https://simpleicons.org/icons/geeksforgeeks.svg" alt="" class="mono-icon" />
+                  <span>GeeksforGeeks</span>
+                </a>
+                <a href="https://www.naukri.com/code360/profile/abhayyadavay?utm=codolio" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="https://simpleicons.org/icons/codingninjas.svg" alt="" class="mono-icon" />
+                  <span>Code360</span>
+                </a>
+                <a href="https://atcoder.jp/users/abhayyadav0090?utm=codolio" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="PNGs/atcoder.png" alt="" class="mono-icon" />
+                  <span>AtCoder</span>
+                </a>
+                <a href="https://www.interviewbit.com/profile/abhayyadav0090/" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="PNGs/interviewbit.png" alt="" />
+                  <span>InterviewBit</span>
+                </a>
+                <a href="https://profiles.topcoder.com/abhayyadav0090" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="https://simpleicons.org/icons/topcoder.svg" alt="" class="mono-icon" />
+                  <span>TopCoder</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="link-group">
+              <h3 class="link-group-title">Socials</h3>
+              <div class="link-pills">
+                <a href="https://x.com/abhayyadav19955" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="https://simpleicons.org/icons/x.svg" alt="" class="mono-icon" />
+                  <span>X / Twitter</span>
+                </a>
+                <a href="https://www.instagram.com/recb.abhay.yadav/" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="PNGs/instagram.png" alt="" />
+                  <span>Instagram</span>
+                </a>
+                <a href="https://www.threads.com/@recb.abhay.yadav" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="https://simpleicons.org/icons/threads.svg" alt="" class="mono-icon" />
+                  <span>Threads</span>
+                </a>
+                <a href="https://discord.gg/P8Qpz96T" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="https://simpleicons.org/icons/discord.svg" alt="" class="mono-icon" />
+                  <span>Discord</span>
+                </a>
+                <a href="https://www.reddit.com/user/Responsible-Eye-7475/" target="_blank" rel="noopener noreferrer" class="link-pill">
+                  <img src="https://simpleicons.org/icons/reddit.svg" alt="" class="mono-icon" />
+                  <span>Reddit</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form" id="contactForm" novalidate>
+            <h3>Send a message</h3>
+            <p class="form-note">Opens your email client with your message pre-filled.</p>
+            <div class="form-field">
+              <label for="fname">Name</label>
+              <input type="text" id="fname" placeholder="Your name" required />
+            </div>
+            <div class="form-field">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" placeholder="you@example.com" required />
+            </div>
+            <div class="form-field">
+              <label for="fmsg">Message</label>
+              <textarea id="fmsg" rows="4" placeholder="What would you like to discuss?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="sendBtn">Open in Email Client</button>
+            <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
       </div>
-      <button class="cta-primary" id="sendBtn" style="width:100%;justify-content:center;">Send Message</button>
-      <p id="form-feedback" style="display:none;margin-top:12px;text-align:center;color:#4ade80;font-size:0.85rem;">✅ Thanks! I'll get back to you soon.</p>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <!-- FOOTER -->
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-logo">Abhay Yadav</div>
-      <p class="footer-sub">B.Tech IT · Full Stack Developer · Building in Public</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-left">© 2026 Abhay Yadav</p>
       <div class="footer-links">
-        <a href="https://github.com/abhayyadav0090" target="_blank">GitHub</a>
-        <a href="https://www.linkedin.com/in/abhay-yadav-6923742b5/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/abhayyadav0090" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/abhay-yadav-6923742b5/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="mailto:abhayyadav19955@gmail.com">Email</a>
       </div>
-      <p class="footer-copy">© 2026 Abhay Yadav · Built with ❤️ and lots of ☕</p>
     </div>
   </footer>
 
