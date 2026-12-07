@@ -332,6 +332,7 @@ a {
   width: 240px;
   height: 240px;
   object-fit: cover;
+  object-position: center top;
   border-radius: 16px;
   border: 1px solid var(--border-strong);
   background: var(--surface);
