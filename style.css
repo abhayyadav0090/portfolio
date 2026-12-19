@@ -844,10 +844,12 @@ a {
   border-color: var(--border-strong);
 }
 
-.link-pill img {
+.link-pill img,
+.link-pill svg {
   width: 17px;
   height: 17px;
   object-fit: contain;
+  flex-shrink: 0;
 }
 
 [data-theme="dark"] .mono-icon {
