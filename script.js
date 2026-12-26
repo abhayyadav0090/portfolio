@@ -108,7 +108,7 @@ const toggleCertsBtn = document.getElementById('toggleCertsBtn');
 if (certsGrid && toggleCertsBtn) {
   toggleCertsBtn.addEventListener('click', () => {
     const expanded = certsGrid.classList.toggle('expanded');
-    toggleCertsBtn.textContent = expanded ? 'Show less' : 'Show all 15';
+    toggleCertsBtn.textContent = expanded ? 'Show less' : 'Show all 16';
   });
 }
 
